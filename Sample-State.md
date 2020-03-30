@@ -70,7 +70,8 @@
       }
     },
     ui: {
-      model: modal
+      loading : false,
+      modal : "modal1"
     },
     errors: {
       login: ["Incorrect username or password"],
