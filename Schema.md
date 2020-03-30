@@ -16,7 +16,6 @@
 | ------------ | ------------- | ------------|
 | id           | integer       | primary key |         
 | title     | string        | not null |
-| artist_name       | string        | not null|
 | artist_id | string        | not null, foreign_key, indexed      |
 | created_at | datetime | |
 | updated_at | datetime | |
