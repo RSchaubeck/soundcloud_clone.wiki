@@ -1,1 +1,3 @@
-Welcome to the soundcloud_clone wiki!
+Soundcloud Clone Home:
+  * MVP List
+  * Schema
