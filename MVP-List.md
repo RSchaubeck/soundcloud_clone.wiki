@@ -4,7 +4,7 @@
 
 **2. Users can create/destroy an account and login/logout**
 **(04/08/2020) ~2 days:**
-  * Users can sing up, delete account, sign in, and sign out
+  * Users can sign up, delete account, sign in, and sign out
   * Users can use a demo account to explore site
   * Users have restricted access based on log in credentials
 
@@ -14,7 +14,7 @@
 
 **4. Like and repost songs (04/13/2020) ~2 days:**
   * Users can like a song
-  * Users user can repost a song
+  * Users can repost a song
 
 **5. User Profile (04/14/2020) ~1 day:**
   * A user's profile has a profile picture
